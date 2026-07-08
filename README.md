@@ -1,2 +1,2 @@
-# smart-parking-
-smart parking detection system using YOLO 11
+# parking-lot-website
+parking lot website 
